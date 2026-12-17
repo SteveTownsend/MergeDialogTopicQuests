@@ -7,7 +7,7 @@ using Mutagen.Bethesda.Synthesis;
 using Noggog;
 using Noggog.StructuredStrings.CSharp;
 
-namespace MergeDialogItemQuests
+namespace MergeDialogTopicQuests
 {
     public class Program
     {
@@ -23,7 +23,6 @@ namespace MergeDialogItemQuests
         {
             int dialogItems = 0;
             int questsMerged = 0;
-            int responsesMerged = 0;
             int needsCheck = 0;
             int dialogItemOverrides = 0;
             int skipped = 0;
